@@ -23,9 +23,9 @@ trie_t* isolate_subtreee(trie_t*, node_t*);
 _visualize_ - Takes a pointer to a trie, and produces a list of all the leafs step by step.
 For example, for a trie that terminates in the leafs nodes "thee", "then", and "thrice", it produces:
 
-t-h-e-e
-t-h-e-n
-t-h-r-i-c-e
++ t-h-e-e
++ t-h-e-n
++ t-h-r-i-c-e
 
 Then, from this visualization, it is clear that "the" (as well as "th" and "t" etc.) are also nodes of the trie.
 
