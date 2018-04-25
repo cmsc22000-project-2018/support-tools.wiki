@@ -8,15 +8,15 @@ enter_shell();
 _Within Shell:_
 
 _API (These simply call the API, written by their respective teams):_
-trie_t* new_trie();
-void import_trie(trie_t*);
-void add_node(trie_t*);
-void remove_node(trie_t*, node_t*);
++ trie_t* new_trie();
++ void import_trie(trie_t*);
++ void add_node(trie_t*);
++ void remove_node(trie_t*, node_t*);
 
 _Our functions:_
-void visualize(trie_t*);
-trie_t* trace(trie_t*, node_t*);
-trie_t* isolate_subtreee(trie_t*, node_t*);
++cvoid visualize(trie_t*);
++ trie_t* trace(trie_t*, node_t*);
++ trie_t* isolate_subtreee(trie_t*, node_t*);
 
 **Elaborations:**
 
