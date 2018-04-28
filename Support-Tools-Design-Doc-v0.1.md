@@ -98,7 +98,7 @@ _eviz_ - Exhaustive visualization as described above.
 
 _lviz_ - Leaf visualization as above.
 
-_wviz_ - World visualization as above.
+_wviz_ - Word visualization as above.
 
 _sviz_ - Subtree visualization as above.
 
