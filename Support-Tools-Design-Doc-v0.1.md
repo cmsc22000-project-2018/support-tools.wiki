@@ -1,12 +1,56 @@
-**Design Document:**
-V.0.3 - Elizabeth and Marco @ 10:03PM 4.24.18
+# Purpose
+A tool which, when given a trie, will print out a visualization of the trie for debugging purposes. 
 
-**Function Calls:**
+# Method
+Given a dictionary stored in a trie, we will use the shell to print out representations of the trie in alphabetical order. There will be four different types of visualizations.
+ 
+## Exhaustive Visualization
+The first will be exhaustive and print out all possible paths:
+''''
+b
+b-e
+b-e-t
+b-e-t-s
+b-e-t-t
+b-e-t-t-e
+b-e-t-t-e-r
+b-e-t-t-e-r-s
+''''
 
-enter_shell();
+## Leaf Visualization
+The second visualization will print out each leaf of the trie. 
+''''
+b-e-t-t-e-r-e-d
+b-e-t-t-e-r-m-e-n-t
+b-e-t-t-e-r-s
+''''
 
-_Within Shell:_
+## Word Visualization
+The third visualization will print out every word in the trie.
+''''
+b-e-t
+b-e-t-s
+b-e-t-t-e-r
+b-e-t-t-e-r-s
+b-e-t-t-e-r-m-e-n-t
+''''
 
+## Subtree Visualization
+The fourth visualization will take a string (not necessarily a word) and print all of its children
+''''
+input: 
+b-e-t-t
+output:
+b-e-t-t 
+b-e-t-t-e
+b-e-t-t-e-r
+b-e-t-t-e-r-m
+b-e-t-t-e-r-m-e
+b-e-t-t-e-r-m-e-n
+b-e-t-t-e-r-m-e-n-t
+b-e-t-t-e-r-s
+
+#Shell Functionality
 _API (These simply call the API, written by their respective teams):_
 + trie_t* new_trie();
 + void import_trie(trie_t*);
