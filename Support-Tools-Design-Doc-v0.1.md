@@ -27,13 +27,13 @@ b-e-t-t-e-r-s
 
 ## Word Visualization
 The third visualization will print out every word in the trie.
-''''
+    
 b-e-t
 b-e-t-s
 b-e-t-t-e-r
 b-e-t-t-e-r-s
 b-e-t-t-e-r-m-e-n-t
-''''
+    
 
 ## Subtree Visualization
 The fourth visualization will take a string (not necessarily a word) and print all of its children
@@ -50,7 +50,7 @@ b-e-t-t-e-r-m-e-n
 b-e-t-t-e-r-m-e-n-t
 b-e-t-t-e-r-s
 
-#Shell Functionality
+# Shell Functionality
 _API (These simply call the API, written by their respective teams):_
 + trie_t* new_trie();
 + void import_trie(trie_t*);
