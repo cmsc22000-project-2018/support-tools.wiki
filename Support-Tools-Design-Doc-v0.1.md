@@ -8,12 +8,19 @@ Given a dictionary stored in a trie, we will use the shell to print out represen
 The first will be exhaustive and print out all possible paths:
 ***
 b
+
 b-e
+
 b-e-t
+
 b-e-t-s
+
 b-e-t-t
+
 b-e-t-t-e
+
 b-e-t-t-e-r
+
 b-e-t-t-e-r-s
 ***
 
