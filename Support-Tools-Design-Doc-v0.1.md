@@ -110,20 +110,22 @@ _isolate_subtree_ - This will take a trie and a node and output a pointer to a s
 
 To enter the shell, the user will input:
 
-'''./trie-viz [file]
+    ./trie-viz [file]
 
 From there they will see
 
-'''Welcome to the Trie-Viz shell!
+    Welcome to the Trie-Viz shell!
 Please either load in a trie or create a new one.
 
+
 Here, they will be able to use the commands:
-h - to view all commands possible
-new - to create a new trie
-import [file] - to import a trie
-eviz - exhaustive visualization
-lviz - leaf visualization
-wviz - word visualization
-sviz [node] - sub tree visualization
-add [node] - add a node to the given tree
-remove [node] - removes node from given tree 
+
++ h - to view all commands possible
++ new - to create a new trie
++ import [file] - to import a trie
++ eviz - exhaustive visualization
++ lviz - leaf visualization
++ wviz - word visualization
++ sviz [node] - sub tree visualization
++ add [node] - add a node to the given tree
++ remove [node] - removes node from given tree 
