@@ -76,28 +76,54 @@ b-e-t-t-e-r-s
 ***
 
 # Shell Functionality
-_API (These simply call the API, written by their respective teams):_
+
+_API (These simply call the API for their functionality, and are written by their respective teams):_
+
 + trie_t* new_trie();
 + void import_trie(trie_t*);
 + void add_node(trie_t*);
 + void remove_node(trie_t*, node_t*);
 
-_Our functions:_
-+cvoid visualize(trie_t*);
+_Functions written from scratch:_
++ void eviz(trie_t*);
++ void lviz(trie_t*);
++ void wviz(trie_t*);
++ void sviz(trie_t*, node_t*);
 + trie_t* trace(trie_t*, node_t*);
-+ trie_t* isolate_subtreee(trie_t*, node_t*);
++ trie_t* isolate_subtree(trie_t*, node_t*);
 
 **Elaborations:**
 
-_visualize_ - Takes a pointer to a trie, and produces a list of all the leafs step by step.
-For example, for a trie that terminates in the leafs nodes "thee", "then", and "thrice", it produces:
+_eviz_ - Exhaustive visualization as described above.
 
-+ t-h-e-e
-+ t-h-e-n
-+ t-h-r-i-c-e
+_lviz_ - Leaf visualization as above.
 
-Then, from this visualization, it is clear that "the" (as well as "th" and "t" etc.) are also nodes of the trie.
+_wviz_ - World visualization as above.
+
+_sviz_ - Subtree visualization as above.
 
 _trace_ - This function takes a node and traces the path from that node to the head of the tree. It then produces this as a trie. For example, from the above tree and the node of the terminal "e" in "thee" it produces the full path from the head of the tree to that "e" as a seperate tree. 
 
 _isolate_subtree_ - This will take a trie and a node and output a pointer to a subtree with the given node as its head and all child entries as in the original tree.
+
+## Interface
+
+To enter the shell, the user will input:
+
+'''./trie-viz [file]
+
+From there they will see
+
+'''Welcome to the Trie-Viz shell!
+Please either load in a trie or create a new one.
+
+Here, they will be able to use the commands:
+h - to view all commands possible
+new - to create a new trie
+import [file] - to import a trie
+eviz - exhaustive visualization
+lviz - leaf visualization
+wviz - word visualization
+sviz [node] - sub tree visualization
+add [node] - add a node to the given tree
+remove [node] - removes node from given tree 
