@@ -5,7 +5,10 @@ A tool which, when given a trie, will print out a visualization of the trie for 
 Given a dictionary stored in a trie, we will use the shell to print out representations of the trie in alphabetical order. There will be four different types of visualizations.
  
 ## Exhaustive Visualization
-The first will be exhaustive and print out all possible paths:
+The first will be exhaustive and print out all possible paths
+### Use Cases
+Debugging the flow of a trie
+### Example
 ***
 b
 
@@ -25,7 +28,10 @@ b-e-t-t-e-r-s
 ***
 
 ## Leaf Visualization
-The second visualization will print out each leaf of the trie. 
+The second visualization will print out each leaf of the trie
+### Use Cases:
+Debugging how extensive the words the trie contains is
+### Examples: 
 ***
 b-e-t-t-e-r-e-d
 
@@ -35,7 +41,10 @@ b-e-t-t-e-r-s
 ***
 
 ## Word Visualization
-The third visualization will print out every word in the trie.
+The third visualization will print out every word in the trie
+### Use Cases:
+Debugging whether words are correctly counted as words and not strings
+### Example:
 ***   
 b-e-t
 
@@ -50,6 +59,9 @@ b-e-t-t-e-r-m-e-n-t
 
 ## Subtree Visualization
 The fourth visualization will take a string (not necessarily a word) and print all of its children
+### Use Cases:
+Debugging spelling or whether a specific word has been misspelled. 
+### Examples:
 ***
 input: 
 
