@@ -1,6 +1,6 @@
 # Class: Visualization
 ## Data Types: 
-* dict: trie
+* trie_t * dict
 
 ## Functions 
 function - description (number of arguments function takes in)
