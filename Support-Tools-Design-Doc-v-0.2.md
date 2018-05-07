@@ -103,10 +103,10 @@ _API (These simply call the API for their functionality, and are written by thei
 Note: the print_viz functions will call the viz functions so that the user only has to call the print_viz functions. We will seperate the viz functions and include them in the .h file for testing purposes. 
 
 _Functions written from scratch:_
-+ char** eviz(trie_t*);
-+ char** lviz(trie_t*);
-+ char** wviz(trie_t*);
-+ char** sviz(trie_t*, node_t*);
++ char** eviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** lviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** wviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** sviz(trie_t*, char input[], char path[], int level, char** return_arr, int* return_index);
 + trie_t* trace(trie_t*, node_t*);
 + trie_t* isolate_subtree(trie_t*, node_t*);
 
