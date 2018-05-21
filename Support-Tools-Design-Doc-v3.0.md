@@ -95,12 +95,18 @@ _API (These simply call the API for their functionality, and are written by thei
 + void import_trie(trie_t*);
 + void add_node(trie_t*);
 + void remove_node(trie_t*, node_t*);
++ void print_eviz(char**);
++ void print_lviz(char**);
++ void print_wviz(char**);
++ void print_sviz(char**);
+
+Note: the print_viz functions will call the viz functions so that the user only has to call the print_viz functions. We will separate the viz functions and include them in the .h file for testing purposes. 
 
 _Functions written from scratch:_
-+ void eviz(trie_t*);
-+ void lviz(trie_t*);
-+ void wviz(trie_t*);
-+ void sviz(trie_t*, node_t*);
++ char** eviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** lviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** wviz(trie_t*, char path[], int level, char** return_arr, int* return_index);
++ char** sviz(trie_t*, char input[], char path[], int level, char** return_arr, int* return_index);
 + trie_t* trace(trie_t*, node_t*);
 + trie_t* isolate_subtree(trie_t*, node_t*);
 
@@ -125,10 +131,10 @@ To enter the shell, the user will input:
     ./trie-viz [file]
 
 From there they will see
-
+```
     Welcome to the Trie-Viz shell!
-Please either load in a trie or create a new one.
-
+    Please either load in a trie or create a new one.
+```
 
 Here, they will be able to use the commands:
 
@@ -140,4 +146,4 @@ Here, they will be able to use the commands:
 + wviz - word visualization
 + sviz [node] - sub tree visualization
 + add [node] - add a node to the given tree
-+ remove [node] - removes node from given tree 
++ remove [node] - removes node from given tree
