@@ -4,7 +4,9 @@ This is a short guide for how to set up and use a Redis server. This will likely
 
 # Setting up Redis with a Virtual Machine
 
-The API team has advised everyone in the class to use Redis with a Virtual Machine in order to have a uniform environment. Download the UChicago CS Department's VM here: https://howto.cs.uchicago.edu/vm:index
+The API team has advised everyone in the class to use Redis with a Virtual Machine in order to have a uniform environment. Download the UChicago CS Department's VM here:
+
+https://howto.cs.uchicago.edu/vm:index
 
 After downloading, run setup and Import appliance settings. Login using password "uccs". 
 
@@ -21,10 +23,14 @@ $ sudo make install
 
 Now, you can run a Redis server by running the command $ redis-server
 
+Later on, we'll work with a Redis server that stores information in a trie, and we will be able to use commands to access that information within the tries.
+
+To start testing out some commands, run redis-server in one Terminal, and then open a separate terminal and run "redis-cli <command>". For example, if your redis-server is setup correctly, if you type "redis-cli ping" you should get output of PONG. 
+
 # Setting up Hiredis
 
 Hiredis is a C client library that is used with the Redis server.  
-You will need to install the library in order to run tests for the Redis server.
+You will need to install the library in order to run tests with the Redis server.
 
 Clone the hiredis git repository into the directory containing tests using:
 
