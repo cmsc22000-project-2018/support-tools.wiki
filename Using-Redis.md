@@ -13,17 +13,17 @@ After downloading, run setup and Import appliance settings. Login using password
 Follow the instructions at https://redis.io/topics/quickstart
 Short summary is just to run the following commands:
 
-$ wget http://download.redis.io/redis-stable.tar.gz\ 
-$ tar xvzf redis-stable.tar.gz\
-$ cd redis-stable\
-$ make\ 
-$ sudo make install\
+$ wget http://download.redis.io/redis-stable.tar.gz  
+$ tar xvzf redis-stable.tar.gz  
+$ cd redis-stable  
+$ make  
+$ sudo make install  
 
 Now, you can run a Redis server by running the command $ redis-server
 
 # Setting up Hiredis
 
-Hiredis is a C client library that is used with the Redis server.\
+Hiredis is a C client library that is used with the Redis server.  
 You will need to install the library in order to run tests for the Redis server.
 
 Clone the hiredis git repository into the directory containing tests using:
@@ -32,9 +32,9 @@ $ git clone https://github.com/redis/hiredis.git
 
 Then, inside the hiredis directory:
 
-$ make\
-$ sudo make install\
-$ sudo ldconfig\
+$ make  
+$ sudo make install  
+$ sudo ldconfig  
 
 Now, return to the testing directory and run redis-server. You are now set up to run tests on Redis.
 
