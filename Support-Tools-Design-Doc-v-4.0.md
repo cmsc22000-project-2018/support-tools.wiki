@@ -46,34 +46,25 @@ Debugging how extensive the words the trie contains is
 print 0 only-leaves pre
 
 ## Printing n-completions
-This visualization would
+This visualization will
+### Use Cases:
+### Command: 
+print # n-completions letter #
 
-## Index of Commands
+# Index of Commands
 Note: # refers to the hardcoded trie to call
 + Basic print: 
-' ' '
-print #
-' ' '
+$ print #
 + Printing only words:
-'''
-print # only-words
-'''
+$ print # only-words
 + Printing only words that begin with a prefix:
-'''
-print # only-words prefix
-'''
+$ print # only-words prefix
 + Printing only leaves
-'''
-print # only-leaves
-'''
+$ print # only-leaves
 + Printing only leaves that begin with a prefix:
-'''
-print # only-leaves prefix
-'''
+$ print # only-leaves prefix
 + Printing n-completions:
-'''
-print # n-completions letter #
-'''
+$ print # n-completions letter #
 
 # Team
 + Elizabeth Crowdus
@@ -83,6 +74,6 @@ print # n-completions letter #
 + Richard Pei
 
 # Acknowledgements
-+ This project was supervised by:
+This project was supervised by:
 + Borja Sotomayor (class instructor)
 + Lydia Filipe (class TA)
