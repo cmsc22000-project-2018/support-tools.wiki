@@ -45,38 +45,44 @@ Debugging how extensive the words the trie contains is
 ### Command: 
 print 0 only-leaves pre
 
-## Subtree Visualization, 
-The fourth visualization will take a string (not necessarily a word) and print all of its children
-### Use Cases:
-Debugging spelling or whether a specific word has been misspelled. 
+## Printing n-completions
+This visualization would
 
-## Interface
-
-To enter the shell, the user will input:
-
-    ./trie-viz [file]
-
-From there they will see
-```
-    Welcome to the Trie-Viz shell!
-    Please either load in a trie or create a new one.
-```
-### Index of Commands
-***
-
-***
+## Index of Commands
+Note: # refers to the hardcoded trie to call
++ Basic print: 
+'''
+print #
+'''
++ Printing only words:
+'''
+print # only-words
+'''
++ Printing only words that begin with a prefix:
+'''
+print # only-words prefix
+'''
++ Printing only leaves
+'''
+print # only-leaves
+'''
++ Printing only leaves that begin with a prefix:
+'''
+print # only-leaves prefix
+'''
++ Printing n-completions:
+'''
+print # n-completions letter #
+'''
 
 # Team
-***
-Elizabeth Crowdus
-Marco Kaisth
-Maxine King
-Hongji Li
-Richard Pei
-***
++ Elizabeth Crowdus
++ Marco Kaisth
++ Maxine King
++ Hongji Li
++ Richard Pei
+
 # Acknowledgements
-***
-This project was supervised by:
-Borja Sotomayor (class instructor)
-Lydia Filipe (class TA)
-***
++ This project was supervised by:
++ Borja Sotomayor (class instructor)
++ Lydia Filipe (class TA)
