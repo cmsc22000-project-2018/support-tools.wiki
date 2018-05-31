@@ -46,10 +46,12 @@ Debugging how extensive the words the trie contains is
 print 0 only-leaves pre
 
 ## Printing n-completions
-This visualization will
+This visualization will print the first n completions of a given stem
 ### Use Cases:
+Debugging
 ### Command: 
 print # n-completions letter #
+(where the second # is n of desired completions)
 
 # Index of Commands
 Note: # refers to the hardcoded trie to call
