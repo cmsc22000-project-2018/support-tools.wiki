@@ -51,9 +51,9 @@ This visualization would
 ## Index of Commands
 Note: # refers to the hardcoded trie to call
 + Basic print: 
-'''
+' ' '
 print #
-'''
+' ' '
 + Printing only words:
 '''
 print # only-words
